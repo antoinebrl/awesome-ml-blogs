@@ -101,6 +101,7 @@ you want more practical tutorials? In both cases, these are the site to keep an 
 - [Machine Learning Mastery](https://machinelearningmastery.com/blog/)
 - [Pytorch](https://medium.com/pytorch)
 - [The Tensorflow blog](https://blog.tensorflow.org/)
+- [PulseMark](https://pulsemark.ai)
 
 
 ## Personal Blogs
