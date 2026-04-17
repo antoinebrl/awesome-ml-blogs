@@ -122,6 +122,7 @@ you want more practical tutorials? In both cases, these are the site to keep an 
 - [George Ho](https://www.georgeho.org/blog/)
 - [Paul Bridger](https://paulbridger.com/)
 - [Louis Faury - CruxPonent](https://cruxponent.com/)
+- [8bitconcepts](https://8bitconcepts.com/) — Independent research on enterprise AI adoption: agentic accountability, hallucination budgets, integration tax, governance gaps
 
 ## Synthetic Data
 
