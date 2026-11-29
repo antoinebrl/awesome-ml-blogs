@@ -122,6 +122,7 @@ you want more practical tutorials? In both cases, these are the site to keep an 
 - [George Ho](https://www.georgeho.org/blog/)
 - [Paul Bridger](https://paulbridger.com/)
 - [Louis Faury - CruxPonent](https://cruxponent.com/)
+- [Machine Learning at Scale (Ludovico Bessi)](https://www.machinelearningatscale.com/)
 
 ## Synthetic Data
 
